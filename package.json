@@ -1,0 +1,20 @@
+{
+  "name": "payload402",
+  "version": "0.1.0",
+  "description": "Pay-per-request monetization layer on Solana using HTTP 402",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/express": "^4.17.21"
+  }
+}
